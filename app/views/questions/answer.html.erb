@@ -1,0 +1,10 @@
+<blockquote class="blockquote">
+  <p><%= @question %></p>
+  <footer class="blockquote-footer">You</footer>
+</blockquote>
+<blockquote id="coach" class="blockquote">
+  <p><%= @answer %></p>
+  <footer class="blockquote-footer">Your Coach</footer>
+</blockquote>
+
+<%= link_to "Ask a new question", "/ask", class: "btn btn-primary" %>
